@@ -9,4 +9,9 @@ use Filament\Resources\Pages\CreateRecord;
 class CreateGenero extends CreateRecord
 {
     protected static string $resource = GeneroResource::class;
+
+    protected function getRedirectUrl(): string
+    {
+        return $this->getResource()::getUrl('index');
+    }
 }

@@ -17,7 +17,7 @@ class ContratoResource extends Resource
 {
     protected static ?string $model = Contrato::class;
 
-    protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
+    protected static ?string $navigationIcon = 'heroicon-o-document-text';
     protected static ?string $navigationGroup = 'Recursos Humanos';
     public static function form(Form $form): Form
     {
